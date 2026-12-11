@@ -1,10 +1,10 @@
-# Amazon E-Commerce Clone
+# JavaScript eCommerce Website
 
 A fully functional front-end Amazon-style e-commerce web application built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern web development practices including responsive design, dynamic content rendering, and interactive shopping cart functionality.
 
 ## 🔗 Live Demo
 
-View Live Demo: https://augustusfrancis.github.io/Javascript-Amazon-WebApp/
+View Live Demo: 
 
 ## 📝 Description
 
@@ -103,12 +103,12 @@ javascript-amazon-project-main/
 
 1. Clone or download the repository:
 ```bash
-git clone https://github.com/yourusername/javascript-amazon-project.git
+git clone https://github.com/augustusfrancis/JavaScript-eCommerce-Website.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd javascript-amazon-project-main
+cd JavaScript-eCommerce-Website
 ```
 
 3. Open `index.html` in your web browser:
