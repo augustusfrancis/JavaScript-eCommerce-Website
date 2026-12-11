@@ -27,8 +27,10 @@
 }
 
 .amazon-logo {
-  width: 100px;
-  margin-top: 12px;
+  width: 150px;
+  height: auto;
+  margin-top: 8px;
+  object-fit: contain;
 }
 
 .amazon-mobile-logo {
@@ -50,8 +52,10 @@
 
   .amazon-mobile-logo {
     display: inline-block;
-    height: 35px;
+    height: 45px;
+    width: auto;
     margin-top: 5px;
+    object-fit: contain;
   }
 }
 
