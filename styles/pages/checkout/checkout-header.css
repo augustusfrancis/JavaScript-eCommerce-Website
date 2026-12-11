@@ -26,14 +26,14 @@
   width: 150px;
 }
 
-.amazon-logo {
+.cartComm-logo {
   width: 150px;
   height: auto;
   margin-top: 8px;
   object-fit: contain;
 }
 
-.amazon-mobile-logo {
+.cartComm-mobile-logo {
   display: none;
 }
 
@@ -46,11 +46,11 @@
     width: auto;
   }
 
-  .amazon-logo {
+  .cartComm-logo {
     display: none;
   }
 
-  .amazon-mobile-logo {
+  .cartComm-mobile-logo {
     display: inline-block;
     height: 45px;
     width: auto;

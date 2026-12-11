@@ -1,4 +1,4 @@
-.amazon-header {
+.cartComm-header {
   background-color: rgb(19, 25, 33);
   color: white;
   padding-left: 15px;
@@ -15,12 +15,12 @@
   height: 60px;
 }
 
-.amazon-header-left-section {
+.cartComm-header-left-section {
   width: 180px;
 }
 
 @media (max-width: 800px) {
-  .amazon-header-left-section {
+  .cartComm-header-left-section {
     width: unset;
   }
 }
@@ -38,23 +38,23 @@
   border: 1px solid white;
 }
 
-.amazon-logo {
+.cartComm-logo {
   width: 150px;
   height: auto;
   margin-top: 5px;
   object-fit: contain;
 }
 
-.amazon-mobile-logo {
+.cartComm-mobile-logo {
   display: none;
 }
 
 @media (max-width: 575px) {
-  .amazon-logo {
+  .cartComm-logo {
     display: none;
   }
 
-  .amazon-mobile-logo {
+  .cartComm-mobile-logo {
     display: block;
     height: 45px;
     width: auto;
@@ -63,7 +63,7 @@
   }
 }
 
-.amazon-header-middle-section {
+.cartComm-header-middle-section {
   flex: 1;
   max-width: 850px;
   margin-left: 10px;
@@ -100,7 +100,7 @@
   margin-top: 3px;
 }
 
-.amazon-header-right-section {
+.cartComm-header-right-section {
   width: 180px;
   flex-shrink: 0;
   display: flex;

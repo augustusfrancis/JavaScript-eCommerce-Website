@@ -1,6 +1,6 @@
 # JavaScript eCommerce Website
 
-A fully functional front-end Amazon-style e-commerce web application built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern web development practices including responsive design, dynamic content rendering, and interactive shopping cart functionality.
+A fully functional front-end CartComm e-commerce web application built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern web development practices including responsive design, dynamic content rendering, and interactive shopping cart functionality.
 
 ## 🔗 Live Demo
 
@@ -8,12 +8,12 @@ View Live Demo:
 
 ## 📝 Description
 
-This project is a front-end clone of Amazon's e-commerce platform featuring a complete shopping experience. Users can browse through 40+ products across multiple categories, add items to their cart with quantity selection, proceed to checkout with multiple delivery options, view order history, and track packages. The application is fully responsive and works seamlessly across all device sizes from mobile phones to large desktop screens.
+This project is a front-end e-commerce platform featuring a complete shopping experience. Users can browse through 40+ products across multiple categories, add items to their cart with quantity selection, proceed to checkout with multiple delivery options, view order history, and track packages. The application is fully responsive and works seamlessly across all device sizes from mobile phones to large desktop screens.
 
 ## 📁 Project Structure
 
 ```
-javascript-amazon-project-main/
+javascript-eCommerce-Website/
 ├── index.html              # Main product listing page (entry point)
 ├── checkout.html           # Shopping cart and checkout
 ├── orders.html             # Order history page
@@ -28,15 +28,15 @@ javascript-amazon-project-main/
 │   └── products.js        # Products array with 40+ items
 │
 ├── scripts/
-│   └── amazon.js          # Main application logic (product rendering, cart)
+│   └── cartComm.js        # Main application logic (product rendering, cart)
 │
 ├── styles/
 │   ├── shared/
 │   │   ├── general.css              # Global styles, buttons, utilities
-│   │   └── amazon-header.css        # Header navigation styles
+│   │   └── cartComm-header.css      # Header navigation styles
 │   │
 │   └── pages/
-│       ├── amazon.css               # Product grid and listing styles
+│       ├── cartComm.css             # Product grid and listing styles
 │       ├── orders.css               # Order history page styles
 │       ├── tracking.css             # Package tracking styles
 │       └── checkout/
@@ -44,8 +44,8 @@ javascript-amazon-project-main/
 │           └── checkout-header.css  # Checkout header styles
 │
 └── images/
-    ├── amazon-logo.png, amazon-logo-white.png
-    ├── amazon-mobile-logo.png, amazon-mobile-logo-white.png
+    ├── cartComm-logo.png, cartComm-logo-white.png
+    ├── cartComm-mobile-logo.png, cartComm-mobile-logo-white.png
     ├── icons/                       # UI icons (cart, search, checkmark, etc.)
     ├── ratings/                     # Star rating images (0-5 stars)
     └── products/                    # 60+ product images with variations
