@@ -2,10 +2,6 @@
 
 A fully functional front-end CartComm e-commerce web application built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern web development practices including responsive design, dynamic content rendering, and interactive shopping cart functionality.
 
-## 🔗 Live Demo
-
-View Live Demo: 
-
 ## 📝 Description
 
 This project is a front-end e-commerce platform featuring a complete shopping experience. Users can browse through 40+ products across multiple categories, add items to their cart with quantity selection, proceed to checkout with multiple delivery options, view order history, and track packages. The application is fully responsive and works seamlessly across all device sizes from mobile phones to large desktop screens.
